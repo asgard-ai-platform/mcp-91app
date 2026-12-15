@@ -23,10 +23,10 @@ MCP Server for **91app Admin API** — query-only tools for e-commerce operation
 ### Install
 
 ```bash
-pip install git+https://github.com/asgard-ai-platform/mcp-91app.git
+pip install mcp-91app
 ```
 
-mcp-91app is not published on PyPI yet, so install it from GitHub. To work from source instead:
+To work from source instead:
 
 ```bash
 git clone https://github.com/asgard-ai-platform/mcp-91app.git
