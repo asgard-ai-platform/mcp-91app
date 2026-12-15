@@ -15,10 +15,10 @@
 ### 安裝
 
 ```bash
-pip install git+https://github.com/asgard-ai-platform/mcp-91app.git
+pip install mcp-91app
 ```
 
-mcp-91app 目前尚未發佈到 PyPI，請從 GitHub 安裝。若要改從原始碼執行：
+若要改從原始碼執行：
 
 ```bash
 git clone https://github.com/asgard-ai-platform/mcp-91app.git
